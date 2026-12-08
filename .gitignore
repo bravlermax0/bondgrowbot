@@ -1,0 +1,28 @@
+# Секреты
+.env
+*.env
+!.env.example
+
+# База данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Инструменты
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
